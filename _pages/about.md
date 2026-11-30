@@ -7,21 +7,21 @@ author_profile: true
 
 ## About
 
-I am a **PhD student jointly enrolled at Wageningen University & Research (WUR) and the Graduate School of Chinese Academy of Agricultural Sciences (GS-CAAS)**. My supervisors are **Yann de Mey** and **Xiangdong Hu**.
+I am a **PhD student jointly enrolled at Wageningen University & Research**. My supervisors are **Yann de Mey** and **Xiangdong Hu**, and my co-supervisor is **Ella Kirchner**.
 
-My doctoral research examines **extreme heat shocks, farm adaptation, input decisions, price transmission, and food inflation** in **European and Chinese crop systems**. I study how farms respond to extreme heat and how these responses connect agricultural production decisions with market outcomes.
+My doctoral research focuses on **extreme heat shocks, risk management, and AI in economic and agrifood systems**.
 
 ## Education
 
-- **Joint PhD studies**, Wageningen University & Research (WUR) and Graduate School of Chinese Academy of Agricultural Sciences (GS-CAAS). Supervisors: Yann de Mey and Xiangdong Hu.
+- **Joint PhD studies**, Wageningen University & Research (WUR) and Graduate School of Chinese Academy of Agricultural Sciences (GS-CAAS). Supervisors: Yann de Mey and Xiangdong Hu. Co-supervisor: Ella Kirchner.
 - **M.S. in Economics**, University of Wisconsin–Madison, May 2026.
 - **Undergraduate dual degrees**, Shanghai Ocean University and the University of Tasmania.
 
 ## Research
 
-- Extreme heat shocks in European and Chinese crop systems
-- Farm adaptation and agricultural input decisions
-- Agricultural price transmission and food inflation
+- Extreme heat shocks
+- Risk management
+- AI in economic and agrifood systems
 
 [More about my research](/research/){: .btn .btn-primary }
 [Download CV (PDF)](/files/Yixiao_Chen_CV.pdf){: .btn }

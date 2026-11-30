@@ -5,16 +5,16 @@ permalink: /research/
 author_profile: true
 ---
 
-My doctoral research focuses on **extreme heat shocks, farm adaptation, input decisions, price transmission, and food inflation** in **European and Chinese crop systems**.
+My doctoral research focuses on **extreme heat shocks, risk management, and AI in economic and agrifood systems**.
 
 ## Doctoral research
 
-I am a PhD student jointly enrolled at **Wageningen University & Research (WUR)** and the **Graduate School of Chinese Academy of Agricultural Sciences (GS-CAAS)**, supervised by **Yann de Mey** and **Xiangdong Hu**.
+I am a PhD student jointly enrolled at **Wageningen University & Research**, supervised by **Yann de Mey** and **Xiangdong Hu**, with **Ella Kirchner** as co-supervisor.
 
-My research connects three questions:
+The work follows three lines:
 
-1. **Extreme heat shocks:** How does extreme heat affect crop production in Europe and China?
-2. **Farm adaptation and input decisions:** How do farms adapt to these shocks and adjust their production inputs?
-3. **Price transmission and food inflation:** How do production shocks and farm responses transmit through agricultural markets into food prices and inflation?
+1. **Extreme heat shocks:** how extreme heat affects economic and agrifood outcomes.
+2. **Risk management:** how that exposure is managed across farms and markets.
+3. **AI in economic and agrifood systems:** how artificial intelligence enters analysis and decisions in these systems.
 
-[About and education](/#education){: .btn .btn-primary }
+[About and education](/){: .btn .btn-primary }
