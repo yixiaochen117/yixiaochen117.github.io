@@ -13,7 +13,7 @@ My doctoral research focuses on **extreme heat shocks, risk management, and AI i
 
 ## Education
 
-- **Joint PhD studies**, Wageningen University & Research (WUR) and Graduate School of Chinese Academy of Agricultural Sciences (GS-CAAS). Supervisors: Yann de Mey and Xiangdong Hu. Co-supervisor: Ella Kirchner.
+- **Joint PhD studies**, Wageningen University & Research (WUR). Supervisors: Yann de Mey and Xiangdong Hu. Co-supervisor: Ella Kirchner.
 - **M.S. in Economics**, University of Wisconsin–Madison, May 2026.
 - **Undergraduate dual degrees**, Shanghai Ocean University and the University of Tasmania.
 
